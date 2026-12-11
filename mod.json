@@ -1,0 +1,35 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "fbot.fbot",
+	"name": "fBOT",
+	"developer": "fBOT",
+	"description": "Record, save, load and play back macros from the pause menu.",
+	"settings": {
+		"record-speed": {
+			"type": "float",
+			"name": "Recording Speed",
+			"description": "Game speed while recording a macro (practice mode). 0.5 or lower makes it easier to beat levels.",
+			"default": 0.5,
+			"min": 0.05,
+			"max": 1.0
+		},
+		"playback-speed": {
+			"type": "float",
+			"name": "Playback Speed",
+			"description": "Game speed while a macro is playing back.",
+			"default": 1.0,
+			"min": 0.05,
+			"max": 2.0
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show HUD",
+			"description": "Show a small status label (mode, frame, input count) while recording or playing back.",
+			"default": true
+		}
+	}
+}
