@@ -34,10 +34,10 @@ class $modify(FBotPauseLayer, PauseLayer) {
         } else {
             // fallback: our own menu on the left side
             auto winSize = CCDirector::get()->getWinSize();
-            auto menu = CCMenu::create();
-            menu->setPosition({ 35.f, winSize.height / 2.f });
-            menu->addChild(btn);
-            this->addChild(menu);
+            auto fallbackMenu = CCMenu::create();
+            fallbackMenu->setPosition({ 35.f, winSize.height / 2.f });
+            fallbackMenu->addChild(btn);
+            this->addChild(fallbackMenu);
         }
     }
 

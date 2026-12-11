@@ -170,7 +170,9 @@ namespace fbot {
     // ------------------------------------------------------------------
 
     std::filesystem::path MacroBot::macrosDir() {
-        return Mod::get()->getSaveDir() / "macros";
+        // Saved next to the game: <Geometry Dash folder>/fbot_macros
+        std::error_code ec;
+        return std::filesystem::current_path(ec) / "fbot_macros";
     }
 
     std::vector<std::filesystem::path> MacroBot::listMacros() {
